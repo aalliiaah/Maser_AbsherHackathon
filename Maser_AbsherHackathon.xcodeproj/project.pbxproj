@@ -1,0 +1,563 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		680372B82EDC800000F85F79 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 6803729A2EDC7FFE00F85F79 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 680372A12EDC7FFE00F85F79;
+			remoteInfo = Maser_AbsherHackathon;
+		};
+		680372C22EDC800000F85F79 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 6803729A2EDC7FFE00F85F79 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 680372A12EDC7FFE00F85F79;
+			remoteInfo = Maser_AbsherHackathon;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		680372A22EDC7FFE00F85F79 /* Maser_AbsherHackathon.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Maser_AbsherHackathon.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		680372B72EDC800000F85F79 /* Maser_AbsherHackathonTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = Maser_AbsherHackathonTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		680372C12EDC800000F85F79 /* Maser_AbsherHackathonUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = Maser_AbsherHackathonUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		680372A42EDC7FFF00F85F79 /* Maser_AbsherHackathon */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Maser_AbsherHackathon;
+			sourceTree = "<group>";
+		};
+		680372BA2EDC800000F85F79 /* Maser_AbsherHackathonTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Maser_AbsherHackathonTests;
+			sourceTree = "<group>";
+		};
+		680372C42EDC800000F85F79 /* Maser_AbsherHackathonUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Maser_AbsherHackathonUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		6803729F2EDC7FFE00F85F79 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		680372B42EDC800000F85F79 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		680372BE2EDC800000F85F79 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		680372992EDC7FFE00F85F79 = {
+			isa = PBXGroup;
+			children = (
+				680372A42EDC7FFF00F85F79 /* Maser_AbsherHackathon */,
+				680372BA2EDC800000F85F79 /* Maser_AbsherHackathonTests */,
+				680372C42EDC800000F85F79 /* Maser_AbsherHackathonUITests */,
+				680372A32EDC7FFE00F85F79 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		680372A32EDC7FFE00F85F79 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				680372A22EDC7FFE00F85F79 /* Maser_AbsherHackathon.app */,
+				680372B72EDC800000F85F79 /* Maser_AbsherHackathonTests.xctest */,
+				680372C12EDC800000F85F79 /* Maser_AbsherHackathonUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		680372A12EDC7FFE00F85F79 /* Maser_AbsherHackathon */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 680372CB2EDC800000F85F79 /* Build configuration list for PBXNativeTarget "Maser_AbsherHackathon" */;
+			buildPhases = (
+				6803729E2EDC7FFE00F85F79 /* Sources */,
+				6803729F2EDC7FFE00F85F79 /* Frameworks */,
+				680372A02EDC7FFE00F85F79 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				680372A42EDC7FFF00F85F79 /* Maser_AbsherHackathon */,
+			);
+			name = Maser_AbsherHackathon;
+			packageProductDependencies = (
+			);
+			productName = Maser_AbsherHackathon;
+			productReference = 680372A22EDC7FFE00F85F79 /* Maser_AbsherHackathon.app */;
+			productType = "com.apple.product-type.application";
+		};
+		680372B62EDC800000F85F79 /* Maser_AbsherHackathonTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 680372CE2EDC800000F85F79 /* Build configuration list for PBXNativeTarget "Maser_AbsherHackathonTests" */;
+			buildPhases = (
+				680372B32EDC800000F85F79 /* Sources */,
+				680372B42EDC800000F85F79 /* Frameworks */,
+				680372B52EDC800000F85F79 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				680372B92EDC800000F85F79 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				680372BA2EDC800000F85F79 /* Maser_AbsherHackathonTests */,
+			);
+			name = Maser_AbsherHackathonTests;
+			packageProductDependencies = (
+			);
+			productName = Maser_AbsherHackathonTests;
+			productReference = 680372B72EDC800000F85F79 /* Maser_AbsherHackathonTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		680372C02EDC800000F85F79 /* Maser_AbsherHackathonUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 680372D12EDC800000F85F79 /* Build configuration list for PBXNativeTarget "Maser_AbsherHackathonUITests" */;
+			buildPhases = (
+				680372BD2EDC800000F85F79 /* Sources */,
+				680372BE2EDC800000F85F79 /* Frameworks */,
+				680372BF2EDC800000F85F79 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				680372C32EDC800000F85F79 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				680372C42EDC800000F85F79 /* Maser_AbsherHackathonUITests */,
+			);
+			name = Maser_AbsherHackathonUITests;
+			packageProductDependencies = (
+			);
+			productName = Maser_AbsherHackathonUITests;
+			productReference = 680372C12EDC800000F85F79 /* Maser_AbsherHackathonUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		6803729A2EDC7FFE00F85F79 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1620;
+				LastUpgradeCheck = 1620;
+				TargetAttributes = {
+					680372A12EDC7FFE00F85F79 = {
+						CreatedOnToolsVersion = 16.2;
+					};
+					680372B62EDC800000F85F79 = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = 680372A12EDC7FFE00F85F79;
+					};
+					680372C02EDC800000F85F79 = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = 680372A12EDC7FFE00F85F79;
+					};
+				};
+			};
+			buildConfigurationList = 6803729D2EDC7FFE00F85F79 /* Build configuration list for PBXProject "Maser_AbsherHackathon" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 680372992EDC7FFE00F85F79;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 680372A32EDC7FFE00F85F79 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				680372A12EDC7FFE00F85F79 /* Maser_AbsherHackathon */,
+				680372B62EDC800000F85F79 /* Maser_AbsherHackathonTests */,
+				680372C02EDC800000F85F79 /* Maser_AbsherHackathonUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		680372A02EDC7FFE00F85F79 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		680372B52EDC800000F85F79 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		680372BF2EDC800000F85F79 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		6803729E2EDC7FFE00F85F79 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		680372B32EDC800000F85F79 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		680372BD2EDC800000F85F79 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		680372B92EDC800000F85F79 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 680372A12EDC7FFE00F85F79 /* Maser_AbsherHackathon */;
+			targetProxy = 680372B82EDC800000F85F79 /* PBXContainerItemProxy */;
+		};
+		680372C32EDC800000F85F79 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 680372A12EDC7FFE00F85F79 /* Maser_AbsherHackathon */;
+			targetProxy = 680372C22EDC800000F85F79 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		680372C92EDC800000F85F79 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		680372CA2EDC800000F85F79 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		680372CC2EDC800000F85F79 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Maser_AbsherHackathon/Preview Content\"";
+				DEVELOPMENT_TEAM = 59S9AH5LLK;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.Aliah.Maser-AbsherHackathon";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		680372CD2EDC800000F85F79 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Maser_AbsherHackathon/Preview Content\"";
+				DEVELOPMENT_TEAM = 59S9AH5LLK;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.Aliah.Maser-AbsherHackathon";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		680372CF2EDC800000F85F79 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 59S9AH5LLK;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.Aliah.Maser-AbsherHackathonTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Maser_AbsherHackathon.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Maser_AbsherHackathon";
+			};
+			name = Debug;
+		};
+		680372D02EDC800000F85F79 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 59S9AH5LLK;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.Aliah.Maser-AbsherHackathonTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Maser_AbsherHackathon.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Maser_AbsherHackathon";
+			};
+			name = Release;
+		};
+		680372D22EDC800000F85F79 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 59S9AH5LLK;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.Aliah.Maser-AbsherHackathonUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Maser_AbsherHackathon;
+			};
+			name = Debug;
+		};
+		680372D32EDC800000F85F79 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 59S9AH5LLK;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.Aliah.Maser-AbsherHackathonUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Maser_AbsherHackathon;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		6803729D2EDC7FFE00F85F79 /* Build configuration list for PBXProject "Maser_AbsherHackathon" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				680372C92EDC800000F85F79 /* Debug */,
+				680372CA2EDC800000F85F79 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		680372CB2EDC800000F85F79 /* Build configuration list for PBXNativeTarget "Maser_AbsherHackathon" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				680372CC2EDC800000F85F79 /* Debug */,
+				680372CD2EDC800000F85F79 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		680372CE2EDC800000F85F79 /* Build configuration list for PBXNativeTarget "Maser_AbsherHackathonTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				680372CF2EDC800000F85F79 /* Debug */,
+				680372D02EDC800000F85F79 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		680372D12EDC800000F85F79 /* Build configuration list for PBXNativeTarget "Maser_AbsherHackathonUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				680372D22EDC800000F85F79 /* Debug */,
+				680372D32EDC800000F85F79 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 6803729A2EDC7FFE00F85F79 /* Project object */;
+}
